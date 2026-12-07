@@ -20,7 +20,17 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Read-only" src="https://img.shields.io/badge/tools-read--only-brightgreen">
   <img alt="Languages" src="https://img.shields.io/badge/lang-Ti%E1%BA%BFng%20Vi%E1%BB%87t%20%7C%20English-orange">
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.jerrytrans/gidocs"><img alt="MCP Registry" src="https://img.shields.io/badge/MCP%20Registry-io.github.jerrytrans%2Fgidocs-6E1423"></a>
+  <a href="https://github.com/jerrytrans/gidocs-claude/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/jerrytrans/gidocs-claude?style=social"></a>
 </p>
+
+<p align="center">
+  <img src="docs/assets/minh-hoa.gif" alt="Claude dùng GIDocs: kiểm tra hiệu lực Luật Đất đai và trích nguyên văn Điều 152 / Claude using GIDocs to check validity and quote Article 152" width="720">
+</p>
+
+<p align="center"><sub>Kết quả thật từ công cụ GIDocs (07/12/2026) · Real GIDocs tool output (2026-12-07)</sub></p>
+
+<p align="center"><b>Thấy hữu ích? Bấm ⭐ để nhiều người tìm thấy. · Find it useful? A ⭐ helps others find it.</b></p>
 
 ---
 
@@ -64,6 +74,14 @@ GIDocs đã được nộp vào danh mục kết nối của Claude và đang ch
 
 ```bash
 claude mcp add --transport http gidocs https://gidocs.app/mcp
+```
+
+**4. Ứng dụng MCP khác (Cursor, VS Code, Windsurf…)**
+
+GIDocs có trong [kho MCP chính thức](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.jerrytrans/gidocs) với tên `io.github.jerrytrans/gidocs`. Ứng dụng nào nhận máy chủ MCP qua HTTP đều dùng được địa chỉ `https://gidocs.app/mcp`, ví dụ tệp cấu hình:
+
+```json
+{ "mcpServers": { "gidocs": { "type": "http", "url": "https://gidocs.app/mcp" } } }
 ```
 
 ### Công cụ
@@ -145,6 +163,14 @@ GIDocs has been submitted to Claude's connector directory and is awaiting review
 
 ```bash
 claude mcp add --transport http gidocs https://gidocs.app/mcp
+```
+
+**4. Other MCP clients (Cursor, VS Code, Windsurf…)**
+
+GIDocs is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.jerrytrans/gidocs) as `io.github.jerrytrans/gidocs`. Any client that supports remote HTTP MCP servers can use `https://gidocs.app/mcp`, for example:
+
+```json
+{ "mcpServers": { "gidocs": { "type": "http", "url": "https://gidocs.app/mcp" } } }
 ```
 
 ### Tools

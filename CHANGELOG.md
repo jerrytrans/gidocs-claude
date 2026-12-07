@@ -5,6 +5,11 @@ Format follows Keep a Changelog; versions follow SemVer.
 
 ## [1.0.2] — 2026-12-07
 
+### Thêm / Added
+- `server.json` và quy trình GitHub Actions đăng GIDocs lên kho MCP chính thức (`io.github.jerrytrans/gidocs`). / `server.json` + GitHub Actions workflow publishing to the official MCP Registry.
+- Ảnh động minh họa từ kết quả thật của công cụ, ảnh xem trước khi chia sẻ. / Demo GIF from real tool output; social preview image.
+- Hướng dẫn dùng với ứng dụng MCP khác. / Setup for other MCP clients.
+
 ### Thay đổi / Changed
 - README của plugin viết lại song ngữ cho trang danh mục Claude. / Plugin README rewritten bilingually for the Claude directory page.
 
