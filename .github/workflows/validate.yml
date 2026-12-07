@@ -1,0 +1,27 @@
+name: Kiểm tra plugin / Validate plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kiểm tra marketplace / Validate marketplace
+        run: npx -y @anthropic-ai/claude-code plugin validate .
+      - name: Kiểm tra plugin / Validate plugin
+        run: npx -y @anthropic-ai/claude-code plugin validate ./plugins/gidocs
+      - name: Kiểm tra JSON / Check JSON files
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/gidocs/.claude-plugin/plugin.json plugins/gidocs/.mcp.json; do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" && echo "ok $f"
+          done

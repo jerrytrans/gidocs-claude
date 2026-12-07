@@ -1,0 +1,22 @@
+# Nhật ký thay đổi / Changelog
+
+Định dạng theo [Keep a Changelog](https://keepachangelog.com/), phiên bản theo [SemVer](https://semver.org/).
+Format follows Keep a Changelog; versions follow SemVer.
+
+## [1.0.2] — 2026-12-07
+
+### Thay đổi / Changed
+- README của plugin viết lại song ngữ cho trang danh mục Claude. / Plugin README rewritten bilingually for the Claude directory page.
+
+## [1.0.1] — 2026-12-07
+
+### Thêm / Added
+- `documentationUrl`, `supportUrl`, `termsOfServiceUrl` trong `plugin.json` cho trang danh mục. / Listing fields in `plugin.json`.
+- Email hỗ trợ / Support email: hotro@gidocs.app.
+
+## [1.0.0] — 2026-12-07
+
+### Thêm / Added
+- Cổng kết nối MCP từ xa `https://gidocs.app/mcp` với 5 công cụ chỉ đọc: `tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan`. / Remote MCP connector with 5 read-only tools.
+- Kỹ năng `tra-cuu-luat-viet-nam`: tìm → kiểm tra hiệu lực → đọc Điều → trả lời song ngữ kèm trích dẫn. / Lookup skill with bilingual, cited answers.
+- Marketplace `gidocs` cho Claude Code. / Claude Code marketplace.

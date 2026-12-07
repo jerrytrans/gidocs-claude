@@ -1,0 +1,51 @@
+name: "Báo sai dữ liệu / Data error"
+description: "Hiệu lực sai, thiếu văn bản sửa đổi/thay thế, sai nội dung Điều / Wrong validity, missing amending/replacing document, wrong Article text"
+title: "[Dữ liệu / Data] "
+labels: ["du-lieu", "data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn anh/chị! Người biên tập GIDocs sẽ đối chiếu với văn bản gốc trước khi sửa.
+        Thank you! A GIDocs editor checks the original text before changing anything.
+  - type: input
+    id: so_hieu
+    attributes:
+      label: "Số hiệu văn bản (và Điều nếu có) / Document number (and Article, if any)"
+      placeholder: "45/2013/QH13, Điều 5"
+    validations:
+      required: true
+  - type: dropdown
+    id: loai_loi
+    attributes:
+      label: "Loại sai / Kind of error"
+      options:
+        - "Tình trạng hiệu lực sai / Wrong validity status"
+        - "Thiếu văn bản sửa đổi, thay thế, bãi bỏ / Missing amending, replacing or repealing document"
+        - "Quan hệ sai (văn bản không liên quan) / Wrong relation (unrelated document)"
+        - "Nội dung Điều sai hoặc thiếu / Wrong or missing Article text"
+        - "Thiếu văn bản trên GIDocs / Document missing from GIDocs"
+        - "Khác / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: hien_tai
+    attributes:
+      label: "GIDocs đang ghi gì / What GIDocs shows now"
+      description: "Dán đường dẫn gidocs.app hoặc kết quả công cụ / Paste the gidocs.app link or the tool output"
+    validations:
+      required: true
+  - type: textarea
+    id: dung_ra
+    attributes:
+      label: "Đúng ra phải là gì / What it should be"
+    validations:
+      required: true
+  - type: textarea
+    id: can_cu
+    attributes:
+      label: "Căn cứ / Legal basis"
+      description: "Số hiệu + Điều quy định điều đó, hoặc đường dẫn nguồn chính thức (vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn) / Number + Article that says so, or an official source link"
+      placeholder: "Điều 252 khoản 4 Luật 31/2024/QH15"
+    validations:
+      required: true

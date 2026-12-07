@@ -1,0 +1,22 @@
+name: "Đề xuất / Feature request"
+description: "Công cụ mới, cải thiện kỹ năng, loại câu hỏi Claude chưa trả lời tốt / New tool, skill improvement, questions Claude handles poorly"
+title: "[Đề xuất / Feature] "
+labels: ["de-xuat", "enhancement"]
+body:
+  - type: textarea
+    id: van_de
+    attributes:
+      label: "Anh/chị muốn làm gì? / What are you trying to do?"
+      description: "Ví dụ câu hỏi thực tế / A real example question"
+    validations:
+      required: true
+  - type: textarea
+    id: hien_nay
+    attributes:
+      label: "Hiện tại Claude trả lời thế nào? / How does Claude answer today?"
+  - type: textarea
+    id: de_xuat
+    attributes:
+      label: "Đề xuất / Proposal"
+    validations:
+      required: true

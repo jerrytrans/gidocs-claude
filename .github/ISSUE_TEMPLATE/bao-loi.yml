@@ -1,0 +1,43 @@
+name: "Báo lỗi / Bug report"
+description: "Không kết nối được, công cụ báo lỗi hoặc trả kết quả lạ / Cannot connect, a tool errors or returns odd results"
+title: "[Lỗi / Bug] "
+labels: ["loi", "bug"]
+body:
+  - type: dropdown
+    id: noi_dung
+    attributes:
+      label: "Anh/chị dùng ở đâu? / Where are you using it?"
+      options:
+        - "claude.ai (web)"
+        - "Ứng dụng Claude trên máy tính / Claude desktop app"
+        - "Ứng dụng Claude trên điện thoại / Claude mobile app"
+        - "Claude Code — plugin"
+        - "Claude Code — claude mcp add"
+        - "Khác / Other"
+    validations:
+      required: true
+  - type: input
+    id: cong_cu
+    attributes:
+      label: "Công cụ liên quan / Tool involved"
+      placeholder: "tim_van_ban, doc_dieu, ..."
+  - type: textarea
+    id: mo_ta
+    attributes:
+      label: "Chuyện gì xảy ra? / What happened?"
+      description: "Câu hỏi đã dùng, thông báo lỗi, kết quả nhận được / The prompt you used, error message, result"
+    validations:
+      required: true
+  - type: textarea
+    id: mong_doi
+    attributes:
+      label: "Kết quả mong đợi / Expected result"
+  - type: input
+    id: thoi_diem
+    attributes:
+      label: "Thời điểm xảy ra (kèm múi giờ) / When it happened (with time zone)"
+      placeholder: "2026-12-07 10:30 UTC+7"
+  - type: markdown
+    attributes:
+      value: |
+        Đừng dán thông tin cá nhân hay nội dung bí mật vào đây. / Please do not paste personal or confidential information here.

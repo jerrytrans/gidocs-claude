@@ -1,105 +1,43 @@
-# GIDocs for Claude / GIDocs trong Claude
+# GIDocs — Pháp luật Việt Nam / Vietnamese law
 
-[Tiếng Việt](#tiếng-việt) · [English](#english)
+**Tiếng Việt:** Tra cứu hơn 168.000 văn bản pháp luật Việt Nam trên [GIDocs](https://gidocs.app) ngay trong Claude: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra còn hiệu lực hay không và văn bản nào đã sửa đổi, thay thế, hướng dẫn. Câu trả lời luôn kèm số hiệu, Điều, hiệu lực và đường dẫn gidocs.app. Miễn phí, chỉ đọc, không cần tài khoản.
 
----
+**English:** Look up 168,000+ Vietnamese legal documents on [GIDocs](https://gidocs.app) inside Claude: search by keyword or document number, read the original text of each Article, and check whether a document is in force and what amended, replaced or implements it. Answers always cite the document number, Article, validity status and a gidocs.app link. Free, read-only, no account needed.
 
-## Tiếng Việt
+## Cài đặt / Install
 
-Kết nối [GIDocs](https://gidocs.app) với Claude để tra cứu văn bản pháp luật Việt Nam đã xuất bản: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra hiệu lực và văn bản sửa đổi, thay thế, hướng dẫn. Miễn phí, chỉ đọc, không cần tài khoản GIDocs.
-
-### Cách dùng
-
-**claude.ai / ứng dụng Claude** — mở *Customize → Connectors*, chọn GIDocs nếu có trong danh mục; nếu chưa có, chọn *Add custom connector* và dán:
+Claude Code:
 
 ```
-https://gidocs.app/mcp
+/plugin install gidocs --marketplace jerrytrans/gidocs-claude
 ```
 
-**Claude Code** — cài plugin (cổng kết nối + kỹ năng tra cứu luật):
+claude.ai: Customize → Connectors → Add custom connector → `https://gidocs.app/mcp`
 
-```
-/plugin marketplace add jerrytrans/gidocs-claude
-/plugin install gidocs@gidocs
-```
+## Gồm có / What's included
 
-hoặc chỉ thêm cổng kết nối:
-
-```
-claude mcp add --transport http gidocs https://gidocs.app/mcp
-```
-
-### Công cụ
-
-| Công cụ | Chức năng |
+| Thành phần / Component | Mô tả / Description |
 |---|---|
-| `tim_van_ban` | Tìm văn bản theo từ khóa hoặc số hiệu, không bắt buộc gõ dấu |
-| `doc_van_ban` | Thông tin, hiệu lực, danh sách Điều, văn bản tác động |
-| `doc_dieu` | Nguyên văn một Điều kèm hiệu lực của Điều |
-| `kiem_tra_hieu_luc` | Kiểm tra tối đa 10 số hiệu: còn hiệu lực không, bị sửa đổi/thay thế/bãi bỏ bởi đâu |
-| `van_ban_lien_quan` | Văn bản căn cứ, hướng dẫn, sửa đổi, thay thế, bãi bỏ — cả hai chiều |
+| Cổng MCP / MCP server `gidocs` | `https://gidocs.app/mcp` — 5 công cụ chỉ đọc / 5 read-only tools: `tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan` |
+| Kỹ năng / Skill `tra-cuu-luat-viet-nam` | Tìm → kiểm tra hiệu lực → đọc Điều → trả lời song ngữ kèm trích dẫn / Find → check validity → read the Article → bilingual answer with citations |
 
-Hỏi bằng tiếng Việt hoặc tiếng Anh. Văn bản gốc là tiếng Việt; bản dịch tiếng Anh do Claude tạo không phải bản dịch chính thức, trừ khi được ghi rõ.
+## Câu hỏi mẫu / Example prompts
 
-### Quyền riêng tư
+- *Nghị định 102/2024/NĐ-CP còn hiệu lực không? Đã bị sửa đổi bởi văn bản nào?*
+- *Theo Luật Kinh doanh bất động sản 2023, doanh nghiệp phải đáp ứng điều kiện gì? Trích đúng Điều.*
+- *What does Article 45 of the 2024 Land Law say? Answer in English.*
+- *List the documents implementing the 2024 Land Law that are still in force.*
 
-Cổng chỉ trả dữ liệu công khai. GIDocs không lưu câu hỏi, từ khóa hay tham số gửi qua cổng. Chi tiết: <https://gidocs.app/claude#quyen-rieng-tu>.
+## Lưu ý / Notes
 
-### Hỗ trợ
+- Văn bản gốc là tiếng Việt; bản dịch tiếng Anh do Claude tạo là bản không chính thức trừ khi được ghi rõ. / Source texts are Vietnamese; English renderings by Claude are unofficial unless labelled otherwise.
+- Hiệu lực phản ánh dữ liệu GIDocs tại thời điểm tra cứu; khi dữ liệu mâu thuẫn, kết quả có cảnh báo. / Validity reflects GIDocs data at lookup time; conflicting data is flagged with a warning.
+- Thông tin tham khảo, không thay thế ý kiến luật sư. / For reference only, not a substitute for legal advice.
 
-Email: <hotro@gidocs.app> · <https://gidocs.app/lien-he>
+## Liên kết / Links
 
-*Thông tin tham khảo, không thay thế ý kiến luật sư.*
-
----
-
-## English
-
-Connect [GIDocs](https://gidocs.app) to Claude to look up published Vietnamese legal documents: search by keyword or document number, read the original text of each Article (Điều), and check validity status plus amending, replacing and implementing documents. Free, read-only, no GIDocs account needed.
-
-### Setup
-
-**claude.ai / Claude apps** — open *Customize → Connectors* and pick GIDocs if it is listed; otherwise choose *Add custom connector* and paste:
-
-```
-https://gidocs.app/mcp
-```
-
-**Claude Code** — install the plugin (connector + Vietnamese-law lookup skill):
-
-```
-/plugin marketplace add jerrytrans/gidocs-claude
-/plugin install gidocs@gidocs
-```
-
-or add only the connector:
-
-```
-claude mcp add --transport http gidocs https://gidocs.app/mcp
-```
-
-### Tools
-
-| Tool | What it does |
-|---|---|
-| `tim_van_ban` | Search documents by keyword or number; diacritics optional |
-| `doc_van_ban` | Metadata, validity, list of Articles, affecting documents |
-| `doc_dieu` | Original text of one Article with its own status |
-| `kiem_tra_hieu_luc` | Check up to 10 numbers: in force or not, amended/replaced/repealed by what |
-| `van_ban_lien_quan` | Legal basis, implementing, amending, replacing, repealing documents — both directions |
-
-Ask in Vietnamese or English. Source texts are Vietnamese; English renderings produced by Claude are unofficial unless explicitly labelled otherwise.
-
-### Privacy
-
-The connector returns public data only. GIDocs does not store questions, search terms or tool arguments sent through it. Details: <https://gidocs.app/claude#quyen-rieng-tu>.
-
-### Support
-
-Email: <hotro@gidocs.app> · <https://gidocs.app/lien-he> · Issues: <https://github.com/jerrytrans/gidocs-claude/issues>
-
-*For reference only, not a substitute for legal advice.*
-
-## License
-
-MIT
+- Hướng dẫn / Guide: https://gidocs.app/claude
+- Công cụ / Tool reference: https://github.com/jerrytrans/gidocs-claude/blob/main/docs/TOOLS.md
+- Quyền riêng tư / Privacy: https://gidocs.app/claude#quyen-rieng-tu
+- Báo sai dữ liệu / Report a data error: https://github.com/jerrytrans/gidocs-claude/issues/new?template=bao-sai-du-lieu.yml
+- Hỗ trợ / Support: hotro@gidocs.app

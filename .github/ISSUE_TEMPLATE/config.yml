@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Hướng dẫn sử dụng / Setup guide
+    url: https://gidocs.app/claude
+    about: Cách kết nối GIDocs với Claude / How to connect GIDocs to Claude
+  - name: Báo lỗ hổng bảo mật / Report a security vulnerability
+    url: https://github.com/jerrytrans/gidocs-claude/blob/main/SECURITY.md
+    about: Gửi riêng qua email, không mở issue công khai / Report privately by email, not as a public issue
+  - name: Liên hệ hỗ trợ / Contact support
+    url: https://gidocs.app/lien-he
+    about: hotro@gidocs.app
