@@ -1,0 +1,14 @@
+{
+  "name": "gidocs",
+  "owner": { "name": "GIDocs", "url": "https://gidocs.app" },
+  "metadata": { "description": "GIDocs plugins for Claude — Vietnamese law lookup / Tra cứu pháp luật Việt Nam" },
+  "plugins": [
+    {
+      "name": "gidocs",
+      "source": "./plugins/gidocs",
+      "description": "Look up Vietnamese legal documents, read Articles and check validity with GIDocs (Vietnamese & English). / Tra cứu văn bản pháp luật Việt Nam, đọc Điều, kiểm tra hiệu lực.",
+      "category": "legal",
+      "homepage": "https://gidocs.app/claude"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gidocs": {
+      "type": "http",
+      "url": "https://gidocs.app/mcp"
+    }
+  }
+}
