@@ -1,7 +1,7 @@
 name: "Báo sai dữ liệu / Data error"
 description: "Hiệu lực sai, thiếu văn bản sửa đổi/thay thế, sai nội dung Điều / Wrong validity, missing amending/replacing document, wrong Article text"
 title: "[Dữ liệu / Data] "
-labels: ["du-lieu", "data"]
+labels: ["dữ liệu / data"]
 body:
   - type: markdown
     attributes:

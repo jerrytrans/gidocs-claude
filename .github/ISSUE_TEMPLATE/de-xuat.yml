@@ -1,7 +1,7 @@
 name: "Đề xuất / Feature request"
 description: "Công cụ mới, cải thiện kỹ năng, loại câu hỏi Claude chưa trả lời tốt / New tool, skill improvement, questions Claude handles poorly"
 title: "[Đề xuất / Feature] "
-labels: ["de-xuat", "enhancement"]
+labels: ["enhancement"]
 body:
   - type: textarea
     id: van_de

@@ -1,7 +1,7 @@
 name: "Báo lỗi / Bug report"
 description: "Không kết nối được, công cụ báo lỗi hoặc trả kết quả lạ / Cannot connect, a tool errors or returns odd results"
 title: "[Lỗi / Bug] "
-labels: ["loi", "bug"]
+labels: ["bug"]
 body:
   - type: dropdown
     id: noi_dung
