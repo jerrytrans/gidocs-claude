@@ -1,7 +1,13 @@
 {
   "name": "gidocs",
-  "owner": { "name": "GIDocs", "url": "https://gidocs.app" },
-  "metadata": { "description": "GIDocs plugins for Claude — Vietnamese law lookup / Tra cứu pháp luật Việt Nam" },
+  "owner": {
+    "name": "GIDocs",
+    "url": "https://gidocs.app",
+    "email": "hotro@gidocs.app"
+  },
+  "metadata": {
+    "description": "GIDocs plugins for Claude — Vietnamese law lookup / Tra cứu pháp luật Việt Nam"
+  },
   "plugins": [
     {
       "name": "gidocs",

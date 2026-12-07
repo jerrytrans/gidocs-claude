@@ -45,6 +45,10 @@ Hỏi bằng tiếng Việt hoặc tiếng Anh. Văn bản gốc là tiếng Vi�
 
 Cổng chỉ trả dữ liệu công khai. GIDocs không lưu câu hỏi, từ khóa hay tham số gửi qua cổng. Chi tiết: <https://gidocs.app/claude#quyen-rieng-tu>.
 
+### Hỗ trợ
+
+Email: <hotro@gidocs.app> · <https://gidocs.app/lien-he>
+
 *Thông tin tham khảo, không thay thế ý kiến luật sư.*
 
 ---
@@ -92,7 +96,7 @@ The connector returns public data only. GIDocs does not store questions, search 
 
 ### Support
 
-<https://gidocs.app/lien-he> · Issues: <https://github.com/jerrytrans/gidocs-claude/issues>
+Email: <hotro@gidocs.app> · <https://gidocs.app/lien-he> · Issues: <https://github.com/jerrytrans/gidocs-claude/issues>
 
 *For reference only, not a substitute for legal advice.*
 
