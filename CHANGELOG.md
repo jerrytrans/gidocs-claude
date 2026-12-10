@@ -3,6 +3,11 @@
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/), phiên bản theo [SemVer](https://semver.org/).
 Format follows Keep a Changelog; versions follow SemVer.
 
+## [1.0.4] — 2026-12-11
+
+### Sửa / Fixed
+- Khôi phục `displayName` (bản 1.0.3 bỏ nhầm làm tên không khớp trang đăng ký danh bạ). / Restored `displayName` (removed by mistake in 1.0.3, which made the name differ from the directory listing).
+
 ## [1.0.3] — 2026-12-11
 
 ### Sửa / Fixed
