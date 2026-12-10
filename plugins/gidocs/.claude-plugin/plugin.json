@@ -1,7 +1,6 @@
 {
   "name": "gidocs",
-  "displayName": "GIDocs — Vietnamese law / Pháp luật Việt Nam",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Look up published Vietnamese legal documents on GIDocs: search by keyword or document number, read the original Article text, check validity and amending/replacing documents. Answers in Vietnamese or English with citations. / Tra cứu văn bản pháp luật Việt Nam trên GIDocs: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn Điều, kiểm tra hiệu lực và văn bản sửa đổi, thay thế.",
   "author": {
     "name": "GIDocs",
@@ -23,8 +22,5 @@
     "mcp"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://gidocs.app/claude#quyen-rieng-tu",
-  "documentationUrl": "https://gidocs.app/claude",
-  "supportUrl": "https://gidocs.app/claude#ho-tro",
-  "termsOfServiceUrl": "https://gidocs.app/dieu-khoan"
+  "privacyPolicyUrl": "https://gidocs.app/claude#quyen-rieng-tu"
 }

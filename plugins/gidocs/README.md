@@ -1,25 +1,15 @@
 # GIDocs — Pháp luật Việt Nam / Vietnamese law
 
-**Tiếng Việt:** Tra cứu hơn 168.000 văn bản pháp luật Việt Nam trên [GIDocs](https://gidocs.app) ngay trong Claude: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra còn hiệu lực hay không và văn bản nào đã sửa đổi, thay thế, hướng dẫn. Câu trả lời luôn kèm số hiệu, Điều, hiệu lực và đường dẫn gidocs.app. Miễn phí, chỉ đọc, không cần tài khoản.
+**Tiếng Việt:** Tra cứu hơn 168.000 văn bản pháp luật Việt Nam trên [GIDocs](https://gidocs.app) ngay trong Claude: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra còn hiệu lực hay không và văn bản nào đã sửa đổi, thay thế, hướng dẫn. Câu trả lời luôn kèm số hiệu, Điều, hiệu lực và đường dẫn tới GIDocs. Miễn phí, chỉ đọc, không cần tài khoản.
 
-**English:** Look up 168,000+ Vietnamese legal documents on [GIDocs](https://gidocs.app) inside Claude: search by keyword or document number, read the original text of each Article, and check whether a document is in force and what amended, replaced or implements it. Answers always cite the document number, Article, validity status and a gidocs.app link. Free, read-only, no account needed.
-
-## Cài đặt / Install
-
-Claude Code:
-
-```
-/plugin install gidocs --marketplace jerrytrans/gidocs-claude
-```
-
-claude.ai: Customize → Connectors → Add custom connector → `https://gidocs.app/mcp`
+**English:** Look up 168,000+ Vietnamese legal documents on [GIDocs](https://gidocs.app) inside Claude: search by keyword or document number, read the original text of each Article, and check whether a document is in force and what amended, replaced or implements it. Answers always cite the document number, Article, validity status and a GIDocs link. Free, read-only, no account needed.
 
 ## Gồm có / What's included
 
 | Thành phần / Component | Mô tả / Description |
 |---|---|
-| Cổng MCP / MCP server `gidocs` | `https://gidocs.app/mcp` — 5 công cụ chỉ đọc / 5 read-only tools: `tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan` |
-| Kỹ năng / Skill `tra-cuu-luat-viet-nam` | Tìm → kiểm tra hiệu lực → đọc Điều → trả lời song ngữ kèm trích dẫn / Find → check validity → read the Article → bilingual answer with citations |
+| Cổng MCP GIDocs / GIDocs MCP server | 5 công cụ chỉ đọc / 5 read-only tools: tim_van_ban, doc_van_ban, doc_dieu, kiem_tra_hieu_luc, van_ban_lien_quan |
+| Kỹ năng / Skill tra-cuu-luat-viet-nam | Tìm, kiểm tra hiệu lực, đọc Điều, trả lời song ngữ kèm trích dẫn / Find, check validity, read the Article, bilingual answer with citations |
 
 ## Câu hỏi mẫu / Example prompts
 
@@ -36,8 +26,7 @@ claude.ai: Customize → Connectors → Add custom connector → `https://gidocs
 
 ## Liên kết / Links
 
-- Hướng dẫn / Guide: https://gidocs.app/claude
-- Công cụ / Tool reference: https://github.com/jerrytrans/gidocs-claude/blob/main/docs/TOOLS.md
-- Quyền riêng tư / Privacy: https://gidocs.app/claude#quyen-rieng-tu
-- Báo sai dữ liệu / Report a data error: https://github.com/jerrytrans/gidocs-claude/issues/new?template=bao-sai-du-lieu.yml
+- [Hướng dẫn / Guide](https://gidocs.app/claude)
+- [Quyền riêng tư / Privacy](https://gidocs.app/claude#quyen-rieng-tu)
+- [Báo sai dữ liệu / Report a data error](https://github.com/jerrytrans/gidocs-claude/issues)
 - Hỗ trợ / Support: hotro@gidocs.app

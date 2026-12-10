@@ -3,6 +3,11 @@
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/), phiên bản theo [SemVer](https://semver.org/).
 Format follows Keep a Changelog; versions follow SemVer.
 
+## [1.0.3] — 2026-12-11
+
+### Sửa / Fixed
+- Theo kiểm tra chính sách danh bạ plugin của Claude: bỏ bước cài đặt và đường dẫn trần khỏi README và kỹ năng của plugin (liên kết chỉ dạng [chữ](đường dẫn)); bỏ 4 trường plugin.json không được nhận (displayName, documentationUrl, supportUrl, termsOfServiceUrl). Hướng dẫn cài đặt vẫn ở README chính của repo. / Per the Claude plugin directory policy check: removed install steps and bare URLs from the plugin README and skill (links only as [text](target)); removed 4 unrecognized plugin.json fields. Install instructions remain in the repository README.
+
 ## [1.0.2] — 2026-12-07
 
 ### Thêm / Added

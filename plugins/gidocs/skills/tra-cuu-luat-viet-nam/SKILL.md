@@ -5,7 +5,7 @@ description: Answer questions about Vietnamese law using GIDocs — find the gov
 
 # Tra cứu pháp luật Việt Nam với GIDocs / Vietnamese law lookup
 
-Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan`). If they are not available, tell the user to connect GIDocs (https://gidocs.app/claude) and do not answer legal specifics from memory.
+Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan`). If they are not available, tell the user to connect the GIDocs connector (see the [GIDocs guide](https://gidocs.app/claude)) and do not answer legal specifics from memory.
 
 ## Steps / Các bước
 
@@ -27,7 +27,7 @@ Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_
 
 > **Trả lời ngắn:** …
 >
-> **Căn cứ:** Điều 45 Luật Đất đai số 31/2024/QH15 (Hết hiệu lực một phần — đã được sửa đổi bởi Luật số 43/2024/QH15) — https://gidocs.app/van-ban/…/dieu-45
+> **Căn cứ:** Điều 45 Luật Đất đai số 31/2024/QH15 (Hết hiệu lực một phần — đã được sửa đổi bởi Luật số 43/2024/QH15) — [GIDocs link returned by the tool]
 > > "…trích nguyên văn…"
 >
 > **Lưu ý:** … (thủ tục, thời hạn, văn bản hướng dẫn)
@@ -38,7 +38,7 @@ Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_
 
 > **Short answer:** …
 >
-> **Legal basis:** Article 45, Land Law No. 31/2024/QH15 (*Luật Đất đai*; partially expired — amended by Law No. 43/2024/QH15) — https://gidocs.app/van-ban/…/dieu-45
+> **Legal basis:** Article 45, Land Law No. 31/2024/QH15 (*Luật Đất đai*; partially expired — amended by Law No. 43/2024/QH15) — [GIDocs link returned by the tool]
 > > "…Vietnamese quote…" — *Unofficial translation:* "…"
 >
 > *Thông tin tham khảo, không thay thế ý kiến luật sư. For reference only, not a substitute for legal advice.*
