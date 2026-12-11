@@ -1,11 +1,11 @@
 ---
 name: tra-cuu-luat-viet-nam
-description: Answer questions about Vietnamese law using GIDocs — find the governing documents, quote the exact Article (Điều), check whether it is still in force and whether it was amended or replaced, and cite gidocs.app links. Use for any question about Vietnamese laws, decrees, circulars, decisions, administrative procedures or legal obligations in Vietnam, asked in Vietnamese or English (e.g. "Luật Đất đai 2024 quy định gì về…", "Is Decree 100/2019 still in force?", "thủ tục cấp sổ đỏ").
+description: Answer questions about Vietnamese law using GIDocs — find the governing documents, quote the exact Article (Điều), check whether it is still in force and whether it was amended or replaced, and cite the document link returned by the tool. Use for any question about Vietnamese laws, decrees, circulars, decisions, administrative procedures or legal obligations in Vietnam, asked in Vietnamese or English (e.g. "Luật Đất đai 2024 quy định gì về…", "Is Decree 100/2019 still in force?", "thủ tục cấp sổ đỏ").
 ---
 
 # Tra cứu pháp luật Việt Nam với GIDocs / Vietnamese law lookup
 
-Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan`). If they are not available, tell the user to connect the GIDocs connector (see the [GIDocs guide](https://gidocs.app/claude)) and do not answer legal specifics from memory.
+Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_tra_hieu_luc`, `van_ban_lien_quan`). If they are not available, tell the user to connect the GIDocs connector and do not answer legal specifics from memory.
 
 ## Steps / Các bước
 
@@ -15,7 +15,7 @@ Use the GIDocs connector tools (`tim_van_ban`, `doc_van_ban`, `doc_dieu`, `kiem_
 4. **Implementing rules.** For a law, decrees and circulars often hold the practical details: use `van_ban_lien_quan` with `loai: ["huong_dan"]`.
 5. **Answer.**
    - Answer in the user's language (Vietnamese or English).
-   - Give the direct answer first, then the legal basis: document number, name, Article (and Clause/Point when relevant), its validity status, and the gidocs.app link returned by the tool.
+   - Give the direct answer first, then the legal basis: document number, name, Article (and Clause/Point when relevant), its validity status, and the document link returned by the tool.
    - Quote the key sentence of the Article in Vietnamese. In English answers, add an English rendering: use the translation returned with `ngon_ngu: "en"` when present and say whether it is official or a reviewed reference translation; otherwise label your rendering as an unofficial translation and keep the Vietnamese term in brackets.
    - If GIDocs has no matching document, or the status is "Chưa rõ (Unknown)", say so plainly instead of guessing.
    - If a tool result contains `canh_bao` (warning), the recorded status may be outdated: tell the user the validity is uncertain, name the documents listed in the warning and check them before concluding.

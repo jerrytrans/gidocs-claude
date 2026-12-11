@@ -3,6 +3,11 @@
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/), phiên bản theo [SemVer](https://semver.org/).
 Format follows Keep a Changelog; versions follow SemVer.
 
+## [1.0.5] — 2026-12-11
+
+### Sửa / Fixed
+- Bỏ mọi tên miền, đường dẫn và email khỏi kỹ năng và README của plugin theo chính sách danh bạ; đường dẫn chỉ còn trong các trường liên kết của plugin.json và .mcp.json. / Removed all domains, links and email addresses from the plugin skill and README per directory policy; links remain only in plugin.json / .mcp.json link fields.
+
 ## [1.0.4] — 2026-12-11
 
 ### Sửa / Fixed

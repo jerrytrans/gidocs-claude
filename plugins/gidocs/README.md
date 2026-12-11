@@ -1,8 +1,8 @@
 # GIDocs — Pháp luật Việt Nam / Vietnamese law
 
-**Tiếng Việt:** Tra cứu hơn 168.000 văn bản pháp luật Việt Nam trên [GIDocs](https://gidocs.app) ngay trong Claude: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra còn hiệu lực hay không và văn bản nào đã sửa đổi, thay thế, hướng dẫn. Câu trả lời luôn kèm số hiệu, Điều, hiệu lực và đường dẫn tới GIDocs. Miễn phí, chỉ đọc, không cần tài khoản.
+**Tiếng Việt:** Tra cứu hơn 168.000 văn bản pháp luật Việt Nam trên GIDocs ngay trong Claude: tìm theo từ khóa hoặc số hiệu, đọc nguyên văn từng Điều, kiểm tra còn hiệu lực hay không và văn bản nào đã sửa đổi, thay thế, hướng dẫn. Câu trả lời luôn kèm số hiệu, Điều, hiệu lực và đường dẫn tới GIDocs. Miễn phí, chỉ đọc, không cần tài khoản.
 
-**English:** Look up 168,000+ Vietnamese legal documents on [GIDocs](https://gidocs.app) inside Claude: search by keyword or document number, read the original text of each Article, and check whether a document is in force and what amended, replaced or implements it. Answers always cite the document number, Article, validity status and a GIDocs link. Free, read-only, no account needed.
+**English:** Look up 168,000+ Vietnamese legal documents on GIDocs inside Claude: search by keyword or document number, read the original text of each Article, and check whether a document is in force and what amended, replaced or implements it. Answers always cite the document number, Article, validity status and a GIDocs link. Free, read-only, no account needed.
 
 ## Gồm có / What's included
 
@@ -24,9 +24,6 @@
 - Hiệu lực phản ánh dữ liệu GIDocs tại thời điểm tra cứu; khi dữ liệu mâu thuẫn, kết quả có cảnh báo. / Validity reflects GIDocs data at lookup time; conflicting data is flagged with a warning.
 - Thông tin tham khảo, không thay thế ý kiến luật sư. / For reference only, not a substitute for legal advice.
 
-## Liên kết / Links
+## Hỗ trợ / Support
 
-- [Hướng dẫn / Guide](https://gidocs.app/claude)
-- [Quyền riêng tư / Privacy](https://gidocs.app/claude#quyen-rieng-tu)
-- [Báo sai dữ liệu / Report a data error](https://github.com/jerrytrans/gidocs-claude/issues)
-- Hỗ trợ / Support: hotro@gidocs.app
+Hướng dẫn, chính sách quyền riêng tư và địa chỉ hỗ trợ có trên trang giới thiệu GIDocs trong danh bạ plugin. / The guide, privacy policy and support contact are on the GIDocs listing in the plugin directory.
